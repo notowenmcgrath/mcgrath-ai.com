@@ -1,0 +1,6 @@
+{
+  // mcgrath-ai.com: upload with `npx wrangler deploy` from this folder.
+  "name": "morning-glitter-3d74",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}

@@ -1,4 +1,9 @@
 # mcgrath-ai.com
 
-Backup of the live site, copied from https://mcgrath-ai.com on Saturday 5 December 2026 (served by Cloudflare).
-This is the built site as visitors see it, not the original source files.
+The live site, as served by Cloudflare (Worker morning-glitter-3d74). Every page is in `public/`.
+
+To upload changes, run this from this folder on a computer where Wrangler is logged in to Cloudflare:
+
+    npx wrangler deploy
+
+The upload replaces every file on the site with what is in `public/`. Cloudflare keeps old versions: `npx wrangler rollback` undoes the last upload.
