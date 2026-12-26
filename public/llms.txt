@@ -1,27 +1,30 @@
 # McGrathAi
 
-> Local SEO and AI search visibility (AEO) for home service contractors across New England, based in West Hartford, CT. Run by Owen McGrath.
+> Local SEO and AI search help (AEO) for home service contractors in CT, NY, MA, RI, NH, VT and ME, based in West Hartford, CT. Run by Owen McGrath.
 
 ## Key Facts
 - Founder: Owen McGrath
-- Location: West Hartford, Connecticut (serving CT, MA, RI, NH, VT, ME)
+- Location: West Hartford, Connecticut (serving CT, NY, MA, RI, NH, VT and ME)
 - Phone / Text: (860) 978-4178
 - Email: owen@mcgrath-ai.com
 - Website: https://mcgrath-ai.com/
+- Facts page for AI tools: https://mcgrath-ai.com/ai-instructions/
 - Disambiguation: McGrathAi on mcgrath-ai.com is Owen McGrath's local SEO business in West Hartford, CT. It is not the allergist practice in Chicago on mcgrathai.com.
+- Limit: No one can promise a Google Maps spot or what an AI tool will say.
 
 ## Pricing & Core Offers
 - SEO + AEO Starter: $399/month, no setup fee, month-to-month. Includes Google Business Profile setup and weekly updates, 1 to 2 website page fixes per month, online listing cleanup, review guidance, AI search setup, and a monthly ranking and call report.
 - AI Workflow Consulting & Training: $500 flat one-time fee. Includes a workflow audit, a 90-minute live setup session with ChatGPT or Claude, 5 to 10 custom prompt cards, 1-minute Loom videos, a 1-page crew AI policy, and 14 days of text/email support.
-- Free 2-Minute Google Maps Check: Free personalized screen-recorded video emailed within 24 hours showing why competitors rank ahead on Google Maps and what to fix first.
+- Free 2-minute Google Maps check: Free personalized screen-recorded video emailed within 24 hours showing why competitors rank ahead on Google Maps and what to fix first.
 
 ## Main Pages
 - Home: https://mcgrath-ai.com/
 - Work With Us: https://mcgrath-ai.com/work-with-us/
-- Free Google Business Profile Audit: https://mcgrath-ai.com/free-google-business-profile-audit/
+- Free 2-minute Google Maps check: https://mcgrath-ai.com/free-google-business-profile-audit/
 - About Owen McGrath: https://mcgrath-ai.com/about/
-- SEO & AEO Plain-English Guide: https://mcgrath-ai.com/seo-and-aeo/
+- SEO and AEO Plain-English Guide: https://mcgrath-ai.com/seo-and-aeo/
 - Add-On Services: https://mcgrath-ai.com/add-ons/
+- AI instructions and facts: https://mcgrath-ai.com/ai-instructions/
 
 ## Service Pages
 - Local SEO: https://mcgrath-ai.com/services/local-seo/
